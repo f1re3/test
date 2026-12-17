@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IS250 · Low &amp; Night</title>
+    <link rel="icon" type="image/jpeg" href="lion-roaring-gaming-logo-free-vector.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="#" class="logo" aria-label="Strona główna">
+                <img src="lion-roaring-gaming-logo-free-vector.jpg" alt="Logo Gaming – lew" class="logo-img">
+            </a>
+            <button class="menu-btn" aria-label="Menu">☰</button>
+            <nav class="links">
+                <a href="#o-mnie">O mnie</a>
+                <a href="#uslugi">Usługi</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Witaj na mojej stronie 👋</h1>
+            <p>Prosta, nowoczesna i responsywna strona zbudowana w czystym HTML, CSS i JavaScript.</p>
+            <a href="#kontakt" class="btn">Skontaktuj się</a>
+        </div>
+    </section>
+
+    <section id="o-mnie" class="section">
+        <div class="container">
+            <h2>O mnie</h2>
+            <p class="lead">Tworzę przejrzyste strony internetowe, które dobrze wyglądają na każdym urządzeniu. Stawiam na prostotę, szybkość i dbałość o szczegóły.</p>
+        </div>
+    </section>
+
+    <section id="uslugi" class="section alt">
+        <div class="container">
+            <h2>Usługi</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="icon">🎨</div>
+                    <h3>Projektowanie</h3>
+                    <p>Estetyczne i czytelne interfejsy dopasowane do Twoich potrzeb.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">💻</div>
+                    <h3>Kodowanie</h3>
+                    <p>Szybkie, lekkie strony bez zbędnych bibliotek.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">📱</div>
+                    <h3>Responsywność</h3>
+                    <p>Strona działa świetnie na telefonie, tablecie i komputerze.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontakt" class="section">
+        <div class="container">
+            <h2>Kontakt</h2>
+            <form id="form" class="form">
+                <input type="text" name="imie" placeholder="Imię" required>
+                <input type="email" name="email" placeholder="E-mail" required>
+                <textarea name="wiadomosc" rows="4" placeholder="Wiadomość" required></textarea>
+                <button type="submit" class="btn">Wyślij</button>
+                <p id="msg" class="msg"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <a href="#" class="logo footer-logo" aria-label="Strona główna">
+            <img src="lion-roaring-gaming-logo-free-vector.jpg" alt="Logo Gaming – lew" class="logo-img">
+        </a>
+        <p>© <span id="year"></span> IS250 Low &amp; Night. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
